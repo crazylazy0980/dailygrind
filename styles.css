@@ -1,0 +1,80 @@
+body{
+    padding:0;
+    margin:0;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.flex-center {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.section {
+    margin: 50px 0;
+}
+
+.title {
+    color: #FFF;
+    font-size:20px;
+    flex-direction:column;
+    border:10px solid #33251E ;
+    background-color: #33251E;
+    height: 170px;
+}
+
+.welcome{
+    font-size:20px;
+    flex-direction:column;
+    border:10px solid #EFE3D5  ;
+    background-color: #EFE3D5 ;
+    height: 300px;
+}
+
+.btns {
+    font-size:20px;
+}
+
+.middle {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.MenuB { 
+    border: 3px solid #69432C;
+    background-color:#69432C;
+    border-radius: 3px;
+    padding: 8px 16px;
+    color: #FFF;
+    text-decoration:none;
+}
+
+.mast {
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+}
+
+.card {
+    flex-direction:column;
+    border:2px solid #AAAAAA;
+    background-color:#F5F5F5;
+    border-radius: 10px;
+    width: 200px;
+    height:200px;
+    font-size:20px;
+}
+
+.card p {
+    margin: 0;
+}
+
+.emoji {
+    margin-bottom: 50px;
+    font-size:50px;
+}
