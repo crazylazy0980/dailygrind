@@ -78,3 +78,20 @@ a {
     margin-bottom: 50px;
     font-size:50px;
 }
+
+.about {
+    text-align:center;
+}
+
+.aboutP {
+    padding-bottom:40px;
+}
+
+.time {
+    border:10x solid #33251E  ;
+    background-color: #33251E ;
+    height: 170px;
+    flex-direction:column;
+    color: #FFF;
+    font-size: 20px;
+}
